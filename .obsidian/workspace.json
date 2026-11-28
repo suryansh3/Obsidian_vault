@@ -4,21 +4,21 @@
     "type": "split",
     "children": [
       {
-        "id": "c5f85a37a1d81d7e",
+        "id": "4509724f8bf84da7",
         "type": "tabs",
         "children": [
           {
-            "id": "8a873cea88fb2176",
+            "id": "e7a7b303c61786dc",
             "type": "leaf",
             "state": {
               "type": "markdown",
               "state": {
-                "file": "04 - Academics & CS/Semester 5/SE/SE.md",
+                "file": "00 - Dashboard/Vault Guide.md",
                 "mode": "source",
                 "source": false
               },
               "icon": "lucide-file",
-              "title": "SE"
+              "title": "Vault Guide"
             }
           }
         ]
@@ -233,18 +233,14 @@
             "id": "eda282bd95492004",
             "type": "leaf",
             "state": {
-              "type": "markdown",
-              "state": {
-                "file": "01 - Daily/20260813.md",
-                "mode": "source",
-                "source": false
-              },
+              "type": "empty",
+              "state": {},
               "icon": "lucide-file",
-              "title": "20260813"
+              "title": "New tab"
             }
           },
           {
-            "id": "a48c8579082f6af7",
+            "id": "1a94bbb50241f10d",
             "type": "leaf",
             "state": {
               "type": "review-queue-list-view",
@@ -258,7 +254,7 @@
       }
     ],
     "direction": "horizontal",
-    "width": 318.5
+    "width": 1267.2
   },
   "left-ribbon": {
     "hiddenItems": {
@@ -292,19 +288,27 @@
       "pexels-banner:🚩 Pixel Banner Menu": false
     }
   },
-  "active": "8a873cea88fb2176",
+  "active": "e7a7b303c61786dc",
   "lastOpenFiles": [
+    "00 - Dashboard/Home.md",
+    "01 - Journal/Daily/2026/11-November/2026-11-29-Sunday.md",
+    "04 - Academics & CS/Semester 4/OOPJ (Java)/Theory/Assignment - 9(24052323).md",
+    "04 - Academics & CS/Semester 4/Operating Systems/Lab/OS Lab - Bash Practice Solutions.md",
+    "05 - Second Brain & Knowledge/Clippings/Fitness & Looks/How To Force Your Chest To Grow.md",
+    "02 - Quests/Quest Board.md",
+    "01 - Journal/Daily/2026/11-November/2026-11-15-Sunday.md",
+    "00 - Dashboard/Vault Guide.md",
+    "01 - Journal/Daily/2026/11-November/2026-11-14-Saturday.md",
+    "04 - Academics & CS/Semester 5/SE/SE.md",
     "04 - Academics & CS/Semester 5/SE/Function Point.md",
     "04 - Academics & CS/Semester 4/Discrete Mathematics/Discrete Mathematics - Introduction.md",
     "04 - Academics & CS/Semester 4/Discrete Mathematics/Discrete Mathematics.md",
     "00 - Dashboard/MOC.md",
     "04 - Academics & CS/Semester 4/OOPJ (Java)/OOPJ (Java).md",
     "04 - Academics & CS/Semester 5/DAA/DAA.md",
-    "04 - Academics & CS/Semester 5/SE/SE.md",
     "04 - Academics & CS/Projects/VARUNA/MY Audio Transcript.md",
     "04 - Academics & CS/Projects/Projects.md",
     "01 - Journal/Daily/2026/11-November/2026-11-13-Friday.md",
-    "00 - Dashboard/Home.md",
     "gemini-scribe/Scheduled-Tasks/scheduled-tasks-state.json",
     "gemini-scribe/Prompts/example-expert.md",
     "gemini-scribe/Prompts",
@@ -320,16 +324,8 @@
     "99 - Meta/Gemini Scribe/Agent-Sessions",
     "99 - Meta/Gemini Scribe",
     "99 - Meta/Cleanup Log 2026-11-09.md",
-    "06 Templates/Notes/Unique Note.md",
     "06 Templates/Notes",
-    "06 Templates/Components/Daily RPG Panel.md",
-    "05 - Second Brain & Knowledge/Second Brain.md",
-    "05 - Second Brain & Knowledge/LLM Wiki Schema.md",
-    "03 - AI & ML/AI & ML Roadmap.md",
     "03 - AI & ML",
-    "02 - Quests/Areas/Spiritual.md",
-    "02 - Quests/Areas/Physical.md",
-    "02 - Quests/Areas/Psyche.md",
     "99 - Meta/attachments/Pasted image 20260918150658.png",
     "99 - Meta/attachments/Pasted image 20260918150652.png",
     "99 - Meta/attachments/Pasted image 20260918103454.png",

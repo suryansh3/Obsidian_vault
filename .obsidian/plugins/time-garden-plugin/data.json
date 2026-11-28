@@ -15,7 +15,7 @@
     "creation_time": 1766161818000
   },
   "root": "/",
-  "hasSeenWelcomePopup": false,
+  "hasSeenWelcomePopup": true,
   "welcomeNotePath": "00 - Dashboard/Vault Guide",
   "preventDailyNoteOnFirstRun": true,
   "trackedNoteProperty": "showPopup",

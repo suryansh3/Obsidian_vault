@@ -216,8 +216,13 @@
         "value": "gemini-4-argon",
         "label": "Gemini 4 Argon",
         "maxTemperature": 2
+      },
+      {
+        "value": "gemini-omni-1.2-flash",
+        "label": "Gemini Omni 1.2 Flash",
+        "maxTemperature": 2
       }
     ],
-    "timestamp": 1794549060924
+    "timestamp": 1794730709945
   }
 }

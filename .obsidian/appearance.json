@@ -30,5 +30,6 @@
   "translucency": false,
   "theme": "obsidian",
   "baseFontSize": 17,
-  "baseFontSizeAction": false
+  "baseFontSizeAction": false,
+  "showRibbon": true
 }
