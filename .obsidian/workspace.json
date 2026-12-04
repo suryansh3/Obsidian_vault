@@ -11,14 +11,10 @@
             "id": "e7a7b303c61786dc",
             "type": "leaf",
             "state": {
-              "type": "markdown",
-              "state": {
-                "file": "00 - Dashboard/Vault Guide.md",
-                "mode": "source",
-                "source": false
-              },
+              "type": "empty",
+              "state": {},
               "icon": "lucide-file",
-              "title": "Vault Guide"
+              "title": "New tab"
             }
           }
         ]
@@ -82,8 +78,8 @@
             "state": {
               "type": "recent-files",
               "state": {},
-              "icon": "clock",
-              "title": "Recent files"
+              "icon": "lucide-ghost",
+              "title": "recent-files"
             }
           },
           {
@@ -102,8 +98,8 @@
             "state": {
               "type": "journal-view:b9f3a1c2-0d4e-4f6a-8b1c-2d3e4f5a6b7c",
               "state": {},
-              "icon": "calendar-days",
-              "title": "Calendar"
+              "icon": "lucide-ghost",
+              "title": "journal-view:b9f3a1c2-0d4e-4f6a-8b1c-2d3e4f5a6b7c"
             }
           }
         ]
@@ -126,7 +122,7 @@
             "state": {
               "type": "backlink",
               "state": {
-                "file": "01 - Daily/20251006.md",
+                "file": "08 - Resources/Obsidian Git Sync Guide.md",
                 "collapseAll": false,
                 "extraContext": false,
                 "sortOrder": "alphabetical",
@@ -136,7 +132,7 @@
                 "unlinkedCollapsed": true
               },
               "icon": "links-coming-in",
-              "title": "Backlinks for 20251006"
+              "title": "Backlinks"
             }
           },
           {
@@ -145,12 +141,12 @@
             "state": {
               "type": "outgoing-link",
               "state": {
-                "file": "01 - Daily/20251006.md",
+                "file": "08 - Resources/Obsidian Git Sync Guide.md",
                 "linksCollapsed": false,
                 "unlinkedCollapsed": true
               },
               "icon": "links-going-out",
-              "title": "Outgoing links from 20251006"
+              "title": "Outgoing links"
             }
           },
           {
@@ -188,13 +184,13 @@
             "state": {
               "type": "outline",
               "state": {
-                "file": "conflict-files-obsidian-git.md",
+                "file": "08 - Resources/Obsidian Git Sync Guide.md",
                 "followCursor": false,
                 "showSearch": false,
                 "searchQuery": ""
               },
               "icon": "lucide-list",
-              "title": "Outline of conflict-files-obsidian-git"
+              "title": "Outline"
             }
           },
           {
@@ -225,8 +221,8 @@
             "state": {
               "type": "gemini-agent-view",
               "state": {},
-              "icon": "sparkles",
-              "title": "Agent mode"
+              "icon": "lucide-ghost",
+              "title": "gemini-agent-view"
             }
           },
           {
@@ -243,18 +239,46 @@
             "id": "1a94bbb50241f10d",
             "type": "leaf",
             "state": {
-              "type": "review-queue-list-view",
+              "type": "markdown",
+              "state": {
+                "file": "00 - Dashboard/Home.md",
+                "mode": "preview",
+                "source": false
+              },
+              "icon": "lucide-file",
+              "title": "Home"
+            }
+          },
+          {
+            "id": "8c91e3e172113fe6",
+            "type": "leaf",
+            "state": {
+              "type": "markdown",
+              "state": {
+                "file": "00 - Dashboard/Home.md",
+                "mode": "preview",
+                "source": false
+              },
+              "icon": "lucide-file",
+              "title": "Home"
+            }
+          },
+          {
+            "id": "7acf1f8949b7e75e",
+            "type": "leaf",
+            "state": {
+              "type": "calendar",
               "state": {},
-              "icon": "SpacedRepIcon",
-              "title": "Notes Review Queue"
+              "icon": "calendar-with-checkmark",
+              "title": "Calendar"
             }
           }
         ],
-        "currentTab": 9
+        "currentTab": 10
       }
     ],
     "direction": "horizontal",
-    "width": 1267.2
+    "width": 294.453125
   },
   "left-ribbon": {
     "hiddenItems": {
@@ -266,19 +290,19 @@
       "zk-prefixer:Create new unique note": false,
       "canvas:Create new canvas": false,
       "templates:Insert template": true,
+      "random-note:Open random note": false,
+      "publish:Publish changes...": false,
       "obsidian-spaced-repetition:Review flashcards": false,
+      "obsidian-importer:Import notes": false,
       "obsidian-excalidraw-plugin:New drawing": false,
       "templater-obsidian:Templater": false,
       "homepage:Open homepage": false,
       "obsidian-git:Open Git source control": false,
       "remotely-save:Remotely Save": false,
-      "handwritten-notes:Create empty handwritten note": false,
       "inkporter:Inkporter: Extract Image from File": false,
+      "handwritten-notes:Create empty handwritten note": false,
       "terminal:Open terminal": false,
       "gemini-scribe:Gemini Scribe: Agent mode": false,
-      "obsidian-importer:Import notes": false,
-      "random-note:Open random note": false,
-      "publish:Publish changes...": false,
       "obsidian42-brat:BRAT": false,
       "cmdr:Journals: Open calendar": false,
       "cmdr:Open daily note": false,
@@ -288,16 +312,23 @@
       "pexels-banner:🚩 Pixel Banner Menu": false
     }
   },
-  "active": "e7a7b303c61786dc",
+  "active": "8c91e3e172113fe6",
   "lastOpenFiles": [
+    "08 - Resources/Obsidian Git Sync Guide.md",
     "00 - Dashboard/Home.md",
+    "01 - Journal/Daily/2026/12-December/2026-12-04-Friday.md",
+    "01 - Journal/Daily/2026/12-December",
+    "gemini-scribe/Scheduled-Tasks/Runs",
+    "gemini-scribe/Skills",
+    "gemini-scribe/Background-Tasks",
+    "gemini-scribe/Agent-Sessions",
+    "00 - Dashboard/Vault Guide.md",
     "01 - Journal/Daily/2026/11-November/2026-11-29-Sunday.md",
     "04 - Academics & CS/Semester 4/OOPJ (Java)/Theory/Assignment - 9(24052323).md",
     "04 - Academics & CS/Semester 4/Operating Systems/Lab/OS Lab - Bash Practice Solutions.md",
     "05 - Second Brain & Knowledge/Clippings/Fitness & Looks/How To Force Your Chest To Grow.md",
     "02 - Quests/Quest Board.md",
     "01 - Journal/Daily/2026/11-November/2026-11-15-Sunday.md",
-    "00 - Dashboard/Vault Guide.md",
     "01 - Journal/Daily/2026/11-November/2026-11-14-Saturday.md",
     "04 - Academics & CS/Semester 5/SE/SE.md",
     "04 - Academics & CS/Semester 5/SE/Function Point.md",
@@ -317,15 +348,8 @@
     "99 - Meta/Gemini Scribe/Scheduled-Tasks/scheduled-tasks-state.json",
     "99 - Meta/Gemini Scribe/Prompts/example-expert.md",
     "99 - Meta/Gemini Scribe/Agent-Sessions/2026-07-25 Vault Cross-Linking & Organisation.md",
-    "99 - Meta/Gemini Scribe/Agent-Sessions/2026-05-19 Gemini Scribe Initialization.md",
     "99 - Meta/Gemini Scribe/rag-index-cache.json",
     "99 - Meta/Gemini Scribe/Scheduled-Tasks",
-    "99 - Meta/Gemini Scribe/Prompts",
-    "99 - Meta/Gemini Scribe/Agent-Sessions",
-    "99 - Meta/Gemini Scribe",
-    "99 - Meta/Cleanup Log 2026-11-09.md",
-    "06 Templates/Notes",
-    "03 - AI & ML",
     "99 - Meta/attachments/Pasted image 20260918150658.png",
     "99 - Meta/attachments/Pasted image 20260918150652.png",
     "99 - Meta/attachments/Pasted image 20260918103454.png",
