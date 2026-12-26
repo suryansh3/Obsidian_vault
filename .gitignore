@@ -6,3 +6,22 @@
 desktop.ini
 .obsidian/workspace-mobile.json
 Thumbs.db
+
+# Volatile Obsidian UI & workspace state (Primary conflict source)
+.obsidian/workspace.json
+.obsidian/workspace-mobile.json
+.obsidian/cache
+
+# Obsidian Trash folder
+.trash/
+
+# Plugin files that change frequently or store device-specific state / API keys
+.obsidian/plugins/obsidian-git/data.json
+# Uncomment the next line if you don't want to sync ANY plugin settings across devices:
+# .obsidian/plugins/*/data.json
+
+# OS & Editor junk files
+.DS_Store
+Thumbs.db
+desktop.ini
+*.swp
